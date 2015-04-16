@@ -18,6 +18,9 @@ The [Clojure Core Documentation](http://clojure.github.io/clojure/clojure.core-a
 If you've never used a LISP language or Functional Programming some links here may be of interest:
 (**none right now**)
 
+## Clojure Programming Guidelines ##
+Try to follow [this](https://github.com/bbatsov/clojure-style-guide#naming)
+
 # Tools #
 
 The most important tool I've found, for now, that makes things easy is [Leiningen](http://leiningen.org/), it's a script/environment that makes it easy to run programs by just doing
